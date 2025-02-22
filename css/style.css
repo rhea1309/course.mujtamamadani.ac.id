@@ -1,11 +1,29 @@
 /********** Template CSS **********/
 :root {
-    --primary: #fbcd09;
+    --primary: #FFFF3F;
     --secondary: #757575;
     --light: #F3F6F8;
-    --dark: #1e3365;
-}
+    --dark: #014421;
+    --green: #55A630;
+    --hj: #014421;
 
+
+}
+.arrow{
+    background-color: var(--green);
+    border-radius: 50%;
+
+}
+.bi-arrow-up{
+color: wheat;
+}
+.cp{
+    background-color: var(--dark);
+
+}
+.top{
+    background-color: var(--dark);
+}
 .py-6 {
     padding-top: 6rem;
     padding-bottom: 6rem;
