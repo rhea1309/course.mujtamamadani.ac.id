@@ -1,6 +1,6 @@
 /********** Template CSS **********/
 :root {
-    --primary: #FFFF3F;
+    --primary: #fcb040;
     --secondary: #757575;
     --light: #F3F6F8;
     --dark: #014421;
@@ -8,6 +8,9 @@
     --hj: #014421;
 
 
+}
+.b{
+    background-color: var(--primary);
 }
 .arrow{
     background-color: var(--green);
@@ -22,7 +25,7 @@ color: wheat;
 
 }
 .top{
-    background-color: var(--dark);
+    background-color: var(--primary);
 }
 .py-6 {
     padding-top: 6rem;
@@ -183,8 +186,8 @@ color: wheat;
 .carousel-control-next-icon {
     width: 3rem;
     height: 3rem;
-    background-color: var(--primary);
-    border: 10px solid var(--primary);
+    /* background-color: var(--primary); */
+    /* border: 10px solid var(--primary); */
 }
 
 @media (max-width: 768px) {
