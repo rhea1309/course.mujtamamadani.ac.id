@@ -417,12 +417,12 @@ section {
 .header_side {
 	width: 179px;
 	height: 100%;
-	background: #fcb040;
+	background: #0f623d;
 	box-shadow: 0px 20px 49px rgba(0, 0, 0, 0.27);
 }
 
 .header_side:hover {
-	background: #0f623d;
+	background: #fcb040;
 }
 
 .header_side img {
@@ -716,7 +716,7 @@ section {
 }
 
 .hero_slide_content h1 span {
-	background: #0f623d;
+	background: #fcb040;
 	padding-left: 13px;
 	padding-right: 13px;
 	margin-left: -12px;
