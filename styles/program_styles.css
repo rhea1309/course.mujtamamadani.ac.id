@@ -1,73 +1,86 @@
-:root{
+:root {
   --bg: url('images/program_background.jpg');
   --card-bg: #ffffff;
   --card-border: #e6ebf2;
   --text: #1f2937;
   --muted: #5b6b82;
-  --shadow: 0 4px 20px rgba(16,24,40,.06);
+  --shadow: 0 4px 20px rgba(16, 24, 40, .06);
   --radius: 14px;
   --header-height: 92px;
   --container: 1200px;
+  
 }
-//
-*{box-sizing:border-box}
-html, body { height: 100%; }{
-  margin:0;
+
+* {
+  box-sizing: border-box
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
   font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
 
+
   /* Offset agar h1 & p dimulai tepat di bawah navbar fixed */
-  padding-top: var(--header-height);
+
 }
 
-.wrap{
+.wrap {
   max-width: 1100px;
   margin: 48px auto;
   padding: 0 16px;
 }
 
 h1 {
-    font-size: 24px;
-    font-weight: bold;
-    color: black;
-    margin-bottom: 16px;
-    text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 16px;
+  text-align: center;
 }
 
 p {
-    font-size: 16px;
-    line-height: 1.5;
-    margin: 16px;
-    text-align: justify;
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 16px;
+  text-align: justify;
 }
 
-.prlx_parent
-{
-	overflow: hidden;
-}
-.prlx
-{
-	height: 130% !important;
+.prlx_parent {
+  overflow: hidden;
 }
 
-.cards{
+.prlx {
+  height: 130% !important;
+}
+
+.cards {
   display: grid;
   gap: 18px;
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
-@media(min-width:640px){
-  .cards{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media(min-width:1024px){
-  .cards{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@media(min-width:640px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-.card{
+@media(min-width:1024px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.card {
   display: flex;
   gap: 16px;
-  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: var(--radius);
@@ -75,41 +88,45 @@ p {
   padding: 32px;
   transition: .2s;
 }
-.card:hover{
+
+.card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 30px rgba(16,24,40,.1);
+  box-shadow: 0 10px 30px rgba(16, 24, 40, .1);
 }
 
-.card__icon{
+.card__icon {
   flex: 0 0 56px;
   border-radius: 12px;
   overflow: hidden;
 }
-.card__image{
+
+.card__image {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.card__title{
+.card__title {
   margin: 0 0 4px;
   font-size: 18px;
   font-weight: bold;
   color: black;
 }
-.card__desc{
+
+.card__desc {
   margin: 0;
   color: var(--muted);
   font-size: 14px;
 }
 
-.container{
+.container {
   width: min(var(--container), 100% - 2rem);
   margin-inline: auto;
 }
 
-.site-header{
-  position: fixed; /* menempel di atas */
+.site-header {
+  position: fixed;
+  /* menempel di atas */
   inset: 0 0 auto 0;
   height: var(--header-height);
   background: #ffffff;
@@ -118,28 +135,29 @@ p {
 }
 
 /* ============ Hero ============ */
-.hero{
+.hero {
   position: relative;
   min-height: clamp(380px, 60vh, 640px);
-  background-image: url('images/program_background.jpg'); /* ganti dengan gambar kamu */
+  background-image: url('images/program_background.jpg');
+  /* ganti dengan gambar kamu */
   background-size: cover;
   background-position: center;
   border-radius: 0;
 }
 
-.hero__overlay{
+.hero__overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.4) 65%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, .15) 0%, rgba(0, 0, 0, .4) 65%);
 }
 
-.hero__content{
+.hero__content {
   position: relative;
   padding-block: clamp(48px, 10vh, 120px);
   color: #fff;
 }
 
-.hero h1{
+.hero h1 {
   margin: 0 0 12px 0;
   font-size: clamp(32px, 6vw, 64px);
   font-weight: 800;
@@ -147,16 +165,18 @@ p {
   letter-spacing: .01em;
 }
 
-.hero p{
+.hero p {
   margin: 8px 0 0 0;
   font-size: clamp(16px, 2.4vw, 20px);
   max-width: 60ch;
-  color: rgba(255,255,255,.95);
+  color: rgba(255, 255, 255, .95);
 }
 
-.badge{
-  background: #f59e0b; /* amber-500 */
-  color: #111827;      /* gray-900 */
+.badge {
+  background: #f59e0b;
+  /* amber-500 */
+  color: #111827;
+  /* gray-900 */
   padding: .1em .4em;
   border-radius: .25rem;
 }
@@ -173,56 +193,59 @@ p {
 
 .content p{
   margin: 0 0 24px 0;
-  color: #334155; /* slate-600 */
-*/
+  color: #334155; slate-600 
+  */
 
 
 /*********************************
 5. Home
 *********************************/
 
-.home
-{
-	width: 100%;
-	height: 447px;
+.home {
+  width: 100%;
+  height: 100vh;
 }
-.home_background_container
-{
-	position: absolute;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
+
+.home_background_container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
 }
-.home_background
-{
-	width: 100%;
-	height: 100%;
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-position: center center;
+
+.home_background {
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
 }
-.home_content
-{
-	position: absolute;
-	left: 50%;
-	bottom: 109px;
-	-webkit-transform: translateX(-50%);
-	-moz-transform: translateX(-50%);
-	-ms-transform: translateX(-50%);
-	-o-transform: translateX(-50%);
-	transform: translateX(-50%);
-	background: #ffb606;
-	padding-top: 24px;
-	padding-bottom: 18px;
-	padding-left: 39px;
-	padding-right: 42px;
+
+.home_content {
+  position: absolute;
+  left: 50%;
+  bottom: 109px;
+  -webkit-transform: translateX(-50%);
+  -moz-transform: translateX(-50%);
+  -ms-transform: translateX(-50%);
+  -o-transform: translateX(-50%);
+  transform: translateX(-50%);
+  background: rgba(255, 182, 6, 0.3);
+  backdrop-filter: blur(3px);
+  border-radius: 8px;
+  padding-top: 24px;
+  padding-bottom: 18px;
+  padding-left: 39px;
+  padding-right: 42px;
 }
-.home_content h1
-{
-	font-size: 3rem;
-	font-weight: 400;
-	color: #FFFFFF;
-	line-height: 1 rem;
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
+.home_content h1 {
+  font-size: 3rem;
+  font-family: 'Lora', serif;
+  font-weight: 100;
+  color: #FFFFFF;
+  line-height: 4rem;
 
 }
