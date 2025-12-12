@@ -276,19 +276,16 @@ section
 	position: fixed;
 	top: 45px;
 	left: 50%;
-	-webkit-transform: translateX(-50%);
-	-moz-transform: translateX(-50%);
-	-ms-transform: translateX(-50%);
-	-o-transform: translateX(-50%);
 	transform: translateX(-50%);
 	width: 1318px;
 	height: 104px;
 	background: #FFFFFF;
 	z-index: 10;
-	-webkit-transition: all 200ms ease;
-	-moz-transition: all 200ms ease;
-	-ms-transition: all 200ms ease;
-	-o-transition: all 200ms ease;
+
+	border-radius: 50px;
+	overflow: hidden; /* <— WAJIB Supaya tidak ada putih keluar */
+	box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+
 	transition: all 200ms ease;
 }
 .header.scrolled
