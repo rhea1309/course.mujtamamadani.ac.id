@@ -546,12 +546,13 @@
     margin: 0;
     font-weight: 700;
     }
+}
 
 /************
 14. 400px
 ************/
 
-@media only screen and (min-width: 1400px)
+@media only screen and (max-width: 400px)
 {
 	.home {
     min-height: 520px; /* kunci agar tidak makin tinggi tanpa batas */
