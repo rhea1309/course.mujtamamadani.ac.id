@@ -1,233 +1,274 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>program</title>
-  <link rel="stylesheet" type="text/css" href="styles/bootstrap4/bootstrap.min.css" />
-  <link href="plugins/fontawesome-free-5.0.1/css/fontawesome-all.css" rel="stylesheet" type="text/css" />
-  <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.carousel.css" />
-  <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/owl.theme.default.css" />
-  <link rel="stylesheet" type="text/css" href="plugins/OwlCarousel2-2.2.1/animate.css" />
-  <link rel="stylesheet" type="text/css" href="styles/main_styles.css" />
-  <link rel="stylesheet" type="text/css" href="styles/responsive.css" />
-  <link rel="stylesheet" type="text/css" href="styles/program_styles.css" />
-  <link rel="stylesheet" type="text/css" href="styles/program_responsive.css" />
-</head>
-
-<body>
-  <div class="super_container">
-    <!-- Header -->
-    <header class="header d-flex flex-row">
-      <div class="header_content d-flex flex-row align-items-center">
-        <!-- Logo -->
-        <div class="logo_container">
-          <div class="logo">
-            <img src="images/course.png" alt="" width="260px" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>program</title>
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="styles/bootstrap4/bootstrap.min.css"
+    />
+    <link
+      href="plugins/fontawesome-free-5.0.1/css/fontawesome-all.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="plugins/OwlCarousel2-2.2.1/owl.carousel.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="plugins/OwlCarousel2-2.2.1/owl.theme.default.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="plugins/OwlCarousel2-2.2.1/animate.css"
+    />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+    <link rel="stylesheet" type="text/css" href="styles/main_styles.css" />
+    <link rel="stylesheet" type="text/css" href="styles/responsive.css" />
+    <link rel="stylesheet" type="text/css" href="styles/program_styles.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="styles/program_responsive.css"
+    />
+  </head>
+  <body>
+    <div class="super_container">
+      <!-- Header -->
+      <header class="header d-flex flex-row">
+        <div class="header_content d-flex flex-row align-items-center">
+          <!-- Logo -->
+          <div class="logo_container">
+            <div class="logo">
+              <img src="images/course.png" alt="" width="260px" />
+            </div>
           </div>
+
+          <!-- Main Navigation -->
+          <nav class="main_nav_container">
+            <div class="main_nav">
+              <ul class="main_nav_list">
+                <li class="main_nav_item">
+                  <a class="nav-text" href="index.html">Beranda</a>
+                </li>
+                <li class="main_nav_item">
+                  <a class="nav-text" href="program.html">Program</a>
+                </li>
+                <li class="main_nav_item">
+                  <a class="nav-text" href="courses.html">Pelatihan</a>
+                </li>
+                <li class="main_nav_item">
+                  <a class="nav-text" href="courses.html">Karir</a>
+                </li>
+                <li class="main_nav_item">
+                  <a class="nav-text" href="contact.html">Kontak</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+        <div
+          class="header_side d-flex flex-row justify-content-center align-items-center"
+        >
+          <span><b>Join Now &ensp;</b></span>
         </div>
 
-        <!-- Main Navigation -->
-        <nav class="main_nav_container">
-          <div class="main_nav">
-            <ul class="main_nav_list">
-              <li class="main_nav_item">
-                <a class="nav-text" href="index.html">Beranda</a>
+        <div class="hamburger_container">
+          <i class="fas fa-bars trans_200"></i>
+        </div>
+      </header>
+
+      <!-- Menu -->
+      <div class="menu_container menu_mm">
+        <!-- Menu Close Button -->
+        <div class="menu_close_container">
+          <div class="menu_close"></div>
+        </div>
+
+        <!-- Menu Items -->
+        <div class="menu_inner menu_mm">
+          <div class="menu menu_mm">
+            <ul class="menu_list menu_mm">
+              <li class="menu_item menu_mm">
+                <a href="index.html">Beranda</a>
               </li>
-              <li class="main_nav_item">
-                <a class="nav-text" href="program.html">Program</a>
+              <li class="menu_item menu_mm">
+                <a href="program.html">Program</a>
               </li>
-              <li class="main_nav_item">
-                <a class="nav-text" href="courses.html">Pelatihan</a>
+              <li class="menu_item menu_mm">
+                <a href="courses.html">Pelatihan</a>
               </li>
-              <li class="main_nav_item">
-                <a class="nav-text" href="courses.html">Karir</a>
+              <li class="menu_item menu_mm">
+                <a href="courses.html">Karir</a>
               </li>
-              <li class="main_nav_item">
-                <a class="nav-text" href="contact.html">Kontak</a>
+              <li class="menu_item menu_mm">
+                <a href="contact.html">Kontak</a>
               </li>
             </ul>
+
+            <!-- Menu Social -->
+            <div class="menu_social_container menu_mm">
+              <ul class="menu_social menu_mm">
+                <li class="menu_social_item menu_mm">
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </li>
+                <li class="menu_social_item menu_mm">
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li class="menu_social_item menu_mm">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li class="menu_social_item menu_mm">
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="menu_copyright menu_mm">YUHLEZ All rights reserved</div>
           </div>
-        </nav>
-      </div>
-      <div class="header_side d-flex flex-row justify-content-center align-items-center">
-        <span><b>Join Now &ensp;</b><i class="fa fa-arrow-right"></i></span>
-      </div>
-
-      <div class="hamburger_container">
-        <i class="fas fa-bars trans_200"></i>
-      </div>
-    </header>
-
-    <!-- Menu -->
-    <div class="menu_container menu_mm">
-      <!-- Menu Close Button -->
-      <div class="menu_close_container">
-        <div class="menu_close"></div>
-      </div>
-
-      <!-- Menu Items -->
-      <div class="menu_inner menu_mm">
-        <div class="menu menu_mm">
-          <ul class="menu_list menu_mm">
-            <li class="menu_item menu_mm">
-              <a href="index.html">Beranda</a>
-            </li>
-            <li class="menu_item menu_mm">
-              <a href="program.html">Program</a>
-            </li>
-            <li class="menu_item menu_mm">
-              <a href="courses.html">Pelatihan</a>
-            </li>
-            <li class="menu_item menu_mm">
-              <a href="courses.html">Karir</a>
-            </li>
-            <li class="menu_item menu_mm">
-              <a href="contact.html">Kontak</a>
-            </li>
-          </ul>
-
-          <!-- Menu Social -->
-          <div class="menu_social_container menu_mm">
-            <ul class="menu_social menu_mm">
-              <li class="menu_social_item menu_mm">
-                <a href="#"><i class="fab fa-linkedin-in"></i></a>
-              </li>
-              <li class="menu_social_item menu_mm">
-                <a href="#"><i class="fab fa-instagram"></i></a>
-              </li>
-              <li class="menu_social_item menu_mm">
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-              </li>
-              <li class="menu_social_item menu_mm">
-                <a href="#"><i class="fab fa-twitter"></i></a>
-              </li>
-            </ul>
-          </div>
-
-          <div class="menu_copyright menu_mm">YUHLEZ All rights reserved</div>
         </div>
       </div>
-    </div>
 
-    <!-- Home -->
-    <div class="home">
-      <div class="home_background_container prlx_parent">
-        <div class="home_background prlx" style="background-image: url(images/program_background.jpg)"></div>
-      </div>
-      <div class="home_content">
-        <h1>Temukan Pelatihan Yang Kamu Suka!</h1>
-        <!-- <p>
+      <!-- Home -->
+      <div class="home">
+        <div class="home_background_container prlx_parent">
+          <div
+            class="home_background prlx"
+            style="background-image: url(images/Group\ 1.jpg)"
+          ></div>
+        </div>
+        <div class="home_content">
+          <h1>Temukan pelatihan yang kamu suka!</h1>
+          <p>
             Program bootcamp, learning acceleration, dan corporate training
             dengan mentor berpengalaman.
-          </p> -->
+          </p>
+          <div class="mx-auto text-center" style="color: white;">
+          <a href=""><button class="btn btn-warning btn-lg fw-bold px-4 shadow-sm"><b>Join Now</b></button></a>
+          </div>
+        </div>
       </div>
+
+      <section class="content container">
+        <h1 style="color: black">Program Unggulan</h1>
+        <p>
+          Program pelatihan yang kami tawarkan dirancang untuk membantu peserta
+          mengembangkan keterampilan dan pengetahuan mereka dalam berbagai
+          bidang. Kami memiliki berbagai program yang sesuai dengan kebutuhan
+          dan tujuan Anda.
+        </p>
+      </section>
+      <main class="wrap">
+        <section class="cards">
+          <article class="card">
+            <div class="card__icon">
+              <img
+                src="https://eaa33.org/wp-content/uploads/2024/07/d03e1df0d7a4a44fcdcc00bf05f0730f.jpg"
+                alt="bootcamp"
+                class="card__image"
+              />
+            </div>
+            <div class="card__content">
+              <h3 class="card__title" style="color: black;">Bootcamp</h3>
+              <p class="card__desc">
+                🚀 Tingkatkan skill dan perluas jaringanmu di Bootcamp \[Nama
+                Bootcamp]! Belajar langsung dari mentor berpengalaman dengan
+                materi praktis yang siap dipakai, semua dalam suasana seru dan
+                inspiratif. 🎯 Kuota terbatas—daftar sekarang!
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img
+                src="https://pair.australiaindonesiacentre.org/wp-content/uploads/2022/07/TAP-feature.jpg"
+                alt="learning-acceleration-programs"
+                class="card__image"
+              />
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Learning Acceleration Program</h3>
+              <p class="card__desc">
+                Ikuti Learning Acceleration Program 🚀 dan percepat
+                perkembangan skill kamu lewat pembelajaran intensif, materi
+                praktis, dan networking bersama mentor berpengalaman. 📅 Kuota
+                terbatas—daftar sekarang!
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img
+                src="https://i.pinimg.com/1200x/46/f4/be/46f4bed7eb5f3a7997c4bfe5dbc3fc5b.jpg"
+                alt="coorporate-training"
+                class="card__image"
+              />
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Coorporate Training</h3>
+              <p class="card__desc">
+                Ikuti Corporate Training Program 🚀 untuk tingkatkan
+                kompetensi tim lewat pelatihan intensif, studi kasus nyata, dan
+                bimbingan mentor berpengalaman. 📅 Kuota terbatas—daftarkan
+                perusahaan Anda sekarang!
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlegAQAof9pR4_ujif7pbO2jBe24lctP9pXw&s"
+                alt="coorporate-campaign-partnership-csr"
+                class="card__image"
+              />
+            </div>
+            <div class="card__content">
+              <h3 class="card__title">Coorporate Campaign Partnership & CSR</h3>
+              <p class="card__desc">
+                Bergabunglah dalam Corporate Campaign Partnership & CSR
+                Program 🌱 untuk menciptakan dampak positif dan memperkuat
+                citra perusahaan melalui kolaborasi strategis dan program
+                berkelanjutan. 📅 Hubungi kami sekarang untuk kemitraan CSR yang
+                berdampak luas!
+              </p>
+            </div>
+          </article>
+        </section>
+      </main>
     </div>
 
-    <section class="content container">
-      <h1 style="color: black; padding-top: 50px;">Program Unggulan</h1>
-      <p style="padding-top: 15px; text-align: center;">
-        Program pelatihan yang kami tawarkan dirancang untuk membantu peserta
-        mengembangkan keterampilan dan pengetahuan mereka dalam berbagai
-        bidang. Kami memiliki berbagai program yang sesuai dengan kebutuhan
-        dan tujuan Anda.
-      </p>
-    </section>
-    <main class="wrap">
-      <section class="cards">
-        <article class="card">
-          <div class="card__icon">
-            <img src="https://eaa33.org/wp-content/uploads/2024/07/d03e1df0d7a4a44fcdcc00bf05f0730f.jpg" alt="bootcamp"
-              class="card__image" />
-          </div>
-          <div class="card__content">
-            <h3 class="card__title" style="color: black">Bootcamp</h3>
-            <p class="card__desc">
-              🚀 Tingkatkan skill dan perluas jaringanmu di **Bootcamp \[Nama
-              Bootcamp]**! Belajar langsung dari mentor berpengalaman dengan
-              materi praktis yang siap dipakai, semua dalam suasana seru dan
-              inspiratif. 🎯 Kuota terbatas—daftar sekarang!
-            </p>
-          </div>
-        </article>
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="styles/bootstrap4/popper.js"></script>
+    <script src="styles/bootstrap4/bootstrap.min.js"></script>
+    <script src="plugins/greensock/TweenMax.min.js"></script>
+    <script src="plugins/greensock/TimelineMax.min.js"></script>
+    <script src="plugins/scrollmagic/ScrollMagic.min.js"></script>
+    <script src="plugins/greensock/animation.gsap.min.js"></script>
+    <script src="plugins/greensock/ScrollToPlugin.min.js"></script>
+    <script src="plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+    <script src="plugins/scrollTo/jquery.scrollTo.min.js"></script>
+    <script src="plugins/easing/easing.js"></script>
+    <script src="js/custom.js"></script>
 
-        <article class="card">
-          <div class="card__icon">
-            <img src="https://pair.australiaindonesiacentre.org/wp-content/uploads/2022/07/TAP-feature.jpg"
-              alt="learning-acceleration-programs" class="card__image" />
-          </div>
-          <div class="card__content">
-            <h3 class="card__title">Learning Acceleration Program</h3>
-            <p class="card__desc">
-              Ikuti **Learning Acceleration Program** 🚀 dan percepat
-              perkembangan skill kamu lewat pembelajaran intensif, materi
-              praktis, dan networking bersama mentor berpengalaman. 📅 Kuota
-              terbatas—daftar sekarang!
-            </p>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__icon">
-            <img
-              src="https://cariilmu.co.id/_next/image?url=https%3A%2F%2Fcariilmu-bucket.s3.ap-southeast-1.amazonaws.com%2Fcorporate-training%2Fassets%2Fthumb-yt.png&w=3840&q=75s"
-              alt="coorporate-training" class="card__image" />
-          </div>
-          <div class="card__content">
-            <h3 class="card__title">Coorporate Training</h3>
-            <p class="card__desc">
-              Ikuti **Corporate Training Program** 🚀 untuk tingkatkan
-              kompetensi tim lewat pelatihan intensif, studi kasus nyata, dan
-              bimbingan mentor berpengalaman. 📅 Kuota terbatas—daftarkan
-              perusahaan Anda sekarang!
-            </p>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card__icon">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlegAQAof9pR4_ujif7pbO2jBe24lctP9pXw&s"
-              alt="coorporate-campaign-partnership-csr" class="card__image" />
-          </div>
-          <div class="card__content">
-            <h3 class="card__title">Coorporate Campaign Partnership & CSR</h3>
-            <p class="card__desc">
-              Bergabunglah dalam **Corporate Campaign Partnership & CSR
-              Program** 🌱 untuk menciptakan dampak positif dan memperkuat
-              citra perusahaan melalui kolaborasi strategis dan program
-              berkelanjutan. 📅 Hubungi kami sekarang untuk kemitraan CSR yang
-              berdampak luas!
-            </p>
-          </div>
-        </article>
-      </section>
-    </main>
-  </div>
-
-  <script src="js/jquery-3.2.1.min.js"></script>
-  <script src="styles/bootstrap4/popper.js"></script>
-  <script src="styles/bootstrap4/bootstrap.min.js"></script>
-  <script src="plugins/greensock/TweenMax.min.js"></script>
-  <script src="plugins/greensock/TimelineMax.min.js"></script>
-  <script src="plugins/scrollmagic/ScrollMagic.min.js"></script>
-  <script src="plugins/greensock/animation.gsap.min.js"></script>
-  <script src="plugins/greensock/ScrollToPlugin.min.js"></script>
-  <script src="plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
-  <script src="plugins/scrollTo/jquery.scrollTo.min.js"></script>
-  <script src="plugins/easing/easing.js"></script>
-  <script src="js/custom.js"></script>
-
-  <script>
-    (function () {
-      document
-        .querySelector("body")
-        .requestFullscreen()
-        .then(() => {
-          document.querySelector("body").style.overflow = "auto";
-        });
-    })();
-  </script>
-</body>
-
+    <script>
+      (function () {
+        document
+          .querySelector("body")
+          .requestFullscreen()
+          .then(() => {
+            document.querySelector("body").style.overflow = "auto";
+          });
+      })();
+    </script>
+  </body>
 </html>
