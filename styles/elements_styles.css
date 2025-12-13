@@ -666,15 +666,17 @@ section
 	padding-left: 39px;
 	padding-right: 42px;
 }
-.home_content h1
-{
-	font-size: 72px;
-	font-weight: 400;
-	color: #FFFFFF;
-	line-height: 0.5;
-	white-space: nowrap;
-}
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
+.home_content h1 {
+	font-size: 5rem !important;
+	line-height: 1.1 !important;
+	font-family: 'Lora', serif;
+	font-weight: 100;
+	align-items: center;
+	color: #FFFFFF;
+	margin-bottom: 10px;
+}
 /*********************************
 7. Page Section
 *********************************/

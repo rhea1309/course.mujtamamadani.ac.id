@@ -240,11 +240,10 @@ p {
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
 .home_content h1 {
-  font-size: 7.5vh;
-  font-family: 'Lora', serif;
-  font-weight: 100;
-  align-items: center;
-  color: #FFFFFF;
-  line-height: 4rem;
-  margin-bottom: 10px;
+  font-size: clamp(3.5rem, 9vw, 6.5rem);
+font-family: 'Lora', serif;
+font-weight: 100;
+color: #FFFFFF;
+line-height: 1.2;
+margin-bottom: 10px;
 }

@@ -307,17 +307,18 @@ section {
 *********************************/
 
 .header {
-    border-radius: 50px;
-    position: fixed;
-    top: 40px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 1318px;
-    height: 84px;
-    background: #FFFFFF;
-    z-index: 10;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.12); /* <<< Tambahkan */
-    transition: all 200ms ease;
+	border-radius: 50px;
+	position: fixed;
+	top: 40px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 1318px;
+	height: 84px;
+	background: #FFFFFF;
+	z-index: 10;
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+	/* <<< Tambahkan */
+	transition: all 200ms ease;
 	overflow: hidden;
 }
 
@@ -415,7 +416,7 @@ section {
 	background: #fcb040;
 	box-shadow: 0px 20px 49px rgba(0, 0, 0, 0.27);
 	border-top-right-radius: 50px;
-	border-bottom-right-radius: 50px;	
+	border-bottom-right-radius: 50px;
 
 }
 
@@ -707,10 +708,15 @@ section {
 	transform: translateY(0px); */
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
 .hero_slide_content h1 {
-	font-size: 72px;
-	font-weight: 400;
+	font-size: 5rem !important;
+	line-height: 1.1 !important;
+	font-family: 'Lora', serif;
+	font-weight: 100;
+	align-items: center;
 	color: #FFFFFF;
+	margin-bottom: 10px;
 }
 
 .hero_slide_content h1 span {
@@ -870,9 +876,7 @@ section {
 	padding-bottom: 117px;
 }
 
-.section_title {
-	
-}
+.section_title {}
 
 .section_title h1 {
 	display: block;
@@ -925,9 +929,7 @@ section {
 9. Popular
 *********************************/
 
-.popular {
-
-}
+.popular {}
 
 .course_boxes {
 	margin-top: 68px;
@@ -1355,9 +1357,7 @@ input:last-of-type {
 	margin-bottom: 13px;
 }
 
-.event_image {
-	
-}
+.event_image {}
 
 .event_image img {
 	width: 100%;
@@ -1515,110 +1515,111 @@ input:last-of-type {
 .footer_social .menu_social_item:last-child {
 	margin-right: 0px;
 }
+
 .poppins-thin {
-  font-family: "Poppins", sans-serif;
-  font-weight: 100;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 100;
+	font-style: normal;
 }
 
 .poppins-extralight {
-  font-family: "Poppins", sans-serif;
-  font-weight: 200;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 200;
+	font-style: normal;
 }
 
 .poppins-light {
-  font-family: "Poppins", sans-serif;
-  font-weight: 300;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 300;
+	font-style: normal;
 }
 
 .poppins-regular {
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 400;
+	font-style: normal;
 }
 
 .poppins-medium {
-  font-family: "Poppins", sans-serif;
-  font-weight: 500;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 500;
+	font-style: normal;
 }
 
 .poppins-semibold {
-  font-family: "Poppins", sans-serif;
-  font-weight: 600;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 600;
+	font-style: normal;
 }
 
 .poppins-bold {
-  font-family: "Poppins", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 700;
+	font-style: normal;
 }
 
 .poppins-extrabold {
-  font-family: "Poppins", sans-serif;
-  font-weight: 800;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 800;
+	font-style: normal;
 }
 
 .poppins-black {
-  font-family: "Poppins", sans-serif;
-  font-weight: 900;
-  font-style: normal;
+	font-family: "Poppins", sans-serif;
+	font-weight: 900;
+	font-style: normal;
 }
 
 .poppins-thin-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 100;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 100;
+	font-style: italic;
 }
 
 .poppins-extralight-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 200;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 200;
+	font-style: italic;
 }
 
 .poppins-light-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 300;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 300;
+	font-style: italic;
 }
 
 .poppins-regular-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 400;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 400;
+	font-style: italic;
 }
 
 .poppins-medium-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 500;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 500;
+	font-style: italic;
 }
 
 .poppins-semibold-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 600;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 600;
+	font-style: italic;
 }
 
 .poppins-bold-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 700;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 700;
+	font-style: italic;
 }
 
 .poppins-extrabold-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 800;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 800;
+	font-style: italic;
 }
 
 .poppins-black-italic {
-  font-family: "Poppins", sans-serif;
-  font-weight: 900;
-  font-style: italic;
+	font-family: "Poppins", sans-serif;
+	font-weight: 900;
+	font-style: italic;
 }
