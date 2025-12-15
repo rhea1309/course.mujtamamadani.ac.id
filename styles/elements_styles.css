@@ -629,53 +629,79 @@ section
 5. Home
 *********************************/
 
-.home
-{
-	width: 100%;
-	height: 447px;
-}
-.home_background_container
-{
-	position: absolute;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 100%;
-}
-.home_background
-{
-	width: 100%;
-	height: 100%;
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-position: center center;
-}
-.home_content
-{
-	position: absolute;
-	left: 50%;
-	bottom: 109px;
-	-webkit-transform: translateX(-50%);
-	-moz-transform: translateX(-50%);
-	-ms-transform: translateX(-50%);
-	-o-transform: translateX(-50%);
-	transform: translateX(-50%);
-	background: #ffb606;
-	padding-top: 24px;
-	padding-bottom: 18px;
-	padding-left: 39px;
-	padding-right: 42px;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap');
+
+.home {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Full satu layar penuh */
+    overflow: hidden;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
+.home_background_container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.home_background {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+/* Overlay gelap tipis untuk meningkatkan kontras teks */
+.home_background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* Gelap tipis, bisa disesuaikan */
+    z-index: 1;
+}
+
+.home_content {
+    position: absolute;
+    left: 50%;
+    bottom: 30%; /* Lebih fleksibel daripada fixed pixel */
+    transform: translateX(-50%);
+    background: #ffb606; /* Warna golden yellow */
+    padding: 20px 35px; /* Padding lebih kecil agar button tidak terlalu besar */
+    border-radius: 10px; /* Rounded corners untuk tampilan modern & menarik */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); /* Shadow halus untuk depth */
+    z-index: 2;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home_content:hover {
+    transform: translateX(-50%) translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); /* Efek hover lift */
+}
+
 .home_content h1 {
-	font-size: 5rem !important;
-	line-height: 1.1 !important;
-	font-family: 'Lora', serif;
-	font-weight: 100;
-	align-items: center;
-	color: #FFFFFF;
-	margin-bottom: 10px;
+    font-size: 3.5rem; /* Dikecilkan dari 5rem agar tidak terlalu dominan */
+    line-height: 1.2;
+    font-family: 'Lora', serif;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-bottom: 8px;
+}
+
+/* Jika ada teks tambahan atau button lain di dalam .home_content */
+.home_content p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin: 0;
+    font-size: 1.2rem;
 }
 /*********************************
 7. Page Section
@@ -735,65 +761,112 @@ section
 8.1 Buttons
 *********************************/
 
-.buttons_container
-{
-	margin-top: 107px;
-}
-.button
-{
-	display: inline-block;
-	width: 188px;
-	height: 53px;
-	vertical-align: middle;
-	margin-right: 9px;
-	margin-bottom: 15px;
-}
-.button:hover
-{
-	box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
-}
-.button a
-{
-	line-height: 53px;
-	display: block;
-	font-size: 16px;
-	font-weight: 700;
-}
-.button_color_1
-{
-	background: #ffb606;
-}
-.button_color_1 a
-{
-	color: #FFFFFF;
-}
-.button_color_2
-{
-	background: #1a1a1a;
-}
-.button_color_2 a
-{
-	color: #FFFFFF;
-}
-.button_line_1
-{
-	background: transparent;
-	border: solid 2px #ffb606;
-}
-.button_line_1 a
-{
-	color: #ffb606;
-}
-.button_line_2
-{
-	background: transparent;
-	border: solid 2px #1a1a1a;
-}
-.button_line_2 a
-{
-	color: #1a1a1a;
+.buttons_container {
+    margin-top: 107px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
 }
 
+.button {
+    display: inline-block;
+    width: 188px;
+    height: 53px;
+    vertical-align: middle;
+    border-radius: 12px; /* Rounded corners */
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.button:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.button a {
+    line-height: 53px;
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+/* Button Color 1 - Yellow with subtle gradient */
+.button_color_1 {
+    background: linear-gradient(135deg, #ffb606, #ffca3a);
+}
+
+.button_color_1 a {
+    color: #FFFFFF;
+}
+
+.button_color_1:hover {
+    box-shadow: 0 15px 30px rgba(255, 182, 6, 0.4);
+}
+
+/* Button Color 2 - Black with subtle gradient */
+.button_color_2 {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+}
+
+.button_color_2 a {
+    color: #FFFFFF;
+}
+
+.button_color_2:hover {
+    box-shadow: 0 15px 30px rgba(26, 26, 26, 0.5);
+}
+
+/* Button Line 1 - Outline Yellow → Fill on hover */
+.button_line_1 {
+    background: transparent;
+    border: 3px solid #ffb606;
+    box-shadow: none;
+}
+
+.button_line_1 a {
+    color: #ffb606;
+}
+
+.button_line_1:hover {
+    background: linear-gradient(135deg, #ffb606, #ffca3a);
+    border-color: transparent;
+}
+
+.button_line_1:hover a {
+    color: #FFFFFF;
+}
+
+/* Button Line 2 - Outline Black → Fill on hover */
+.button_line_2 {
+    background: transparent;
+    border: 3px solid #1a1a1a;
+    box-shadow: none;
+}
+
+.button_line_2 a {
+    color: #1a1a1a;
+}
+
+.button_line_2:hover {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    border-color: transparent;
+}
+
+.button_line_2:hover a {
+    color: #FFFFFF;
+}
+
+/* Optional: Active press effect */
+.button:active {
+    transform: translateY(-2px) scale(0.98);
+}
 /*********************************
 8.2 Progress Bars
 *********************************/
@@ -1011,47 +1084,92 @@ section
 	margin-top: 3px;
 }
 
-/*********************************
-8.6 Icon Boxes
-*********************************/
+/* ====================== ICON BOXES SECTION ====================== */
 
-.icon_boxes
-{
-	margin-top: 112px;
+.icon_boxes {
+    padding: 80px 0;
+    background-color: #f8f9fa; /* Abu-abu sangat terang sebagai background section */
 }
-.icon_boxes_container
-{
-	margin-top: 109px;
+
+.elements_title {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2c3e50; /* Abu-abu gelap untuk judul */
+    text-align: center;
+    margin-bottom: 60px;
 }
-.icon_box
-{
-	
+
+.icon_boxes_container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
 }
-.icon_box h3
-{
-	font-family: 'Roboto', sans-serif;
-	font-size: 22px;
-	font-weight: 500;
-	color: #1a1a1a;
-	margin-bottom: 13px;
+
+.icon_box {
+    background-color: #ffffff; /* Putih untuk card */
+    border-radius: 12px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Shadow halus */
+    transition: all 0.3s ease;
+    flex: 1;
+    max-width: 360px;
+    text-align: center; /* Ubah ke center agar lebih seimbang */
 }
-.icon_box p
-{
-	font-size: 14px;
-	font-weight: 500;
-	color: #a5a5a5;
-	max-width: 100%;
-	margin-bottom: 0px;
+
+.icon_box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
 }
-.icon_container
-{
-	height: 41px;
-	width: auto;
-	margin-bottom: 30px;
+
+.icon_container {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 30px auto; /* Center dan beri jarak bawah */
+    background: linear-gradient(135deg, #ffb606, #dca10b); /* Gradient biru */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.3);
 }
-.icon_container img
-{
-	height: 100%;
+
+.icon_container img {
+    width: 50px;
+    height: 50px;
+    filter: brightness(0) invert(1); /* Membuat ikon menjadi putih */
+    transition: transform 0.3s ease;
+}
+
+.icon_box:hover .icon_container img {
+    transform: scale(1.15);
+}
+
+.icon_box h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #2c3e50; /* Abu-abu gelap */
+    margin-bottom: 20px;
+}
+
+.icon_box p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #6c757d; /* Abu-abu sedang untuk teks */
+    margin-bottom: 0;
+}
+
+/* Responsif */
+@media (max-width: 991px) {
+    .icon_boxes_container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .icon_box {
+        max-width: 500px;
+        width: 100%;
+    }
 }
 
 /*********************************
