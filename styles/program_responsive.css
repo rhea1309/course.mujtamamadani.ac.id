@@ -297,18 +297,22 @@
 @media only screen and (max-width: 575px)
 {
 	h1{font-size: 24px;}
-	p{font-size:13px;}
+	p{font-size:10px;}
 	.header
 	{
 		height: 74px;
 	}
 	.logo_container
 	{
-		padding-left: 15px;
+		padding-left: 5px;
+		
+		
 	}
 	.logo img
 	{
 		width: 30px;
+		width: clamp(120px, 20vw, 260px);
+        height: auto;
 	}
 	.logo span
 	{

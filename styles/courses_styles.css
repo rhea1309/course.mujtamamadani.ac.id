@@ -271,7 +271,7 @@ section
 .header
 {
 	position: fixed;
-	top: 45px;
+	top: 25px;
 	left: 50%;
 	transform: translateX(-50%);
 	width: 1318px;
@@ -668,7 +668,7 @@ section
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap');
 .home_content h1 {
-	font-size: 4rem !important;
+	font-size: clamp(36px, 7vw, 64px);
 	line-height: 1.1 !important;
 	font-family: 'Lora', serif;
 	font-weight: 100;
