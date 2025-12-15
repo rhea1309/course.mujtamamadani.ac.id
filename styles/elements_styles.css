@@ -269,11 +269,11 @@ section
 .header
 {
 	position: fixed;
-	top: 45px;
+	top: 25px;
 	left: 50%;
 	transform: translateX(-50%);
 	width: 1318px;
-	height: 104px;
+	height: 84px;
 	background: #FFFFFF;
 	z-index: 10;
 
